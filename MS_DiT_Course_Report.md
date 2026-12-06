@@ -246,7 +246,7 @@ flowchart LR
 
 ## 附录：项目代码结构与复现说明
 
-完整方案代码位于 `/home/temp/xiangsi/ms_dit_gen/`，目录结构清晰、模块解耦：
+完整方案代码已公开托管于 GitHub，目录结构清晰、模块解耦：
 - `ms_dit_gen/data.py`：STL-10 数据集加载、分层划分与多源条件提取（Sobel/Laplacian 边缘 + 8×8 低频色彩布局）。
 - `ms_dit_gen/model.py`：DiT 骨干网络、ConditionTokenizer、ACMG-DiT Block（双源交叉注意力 + 自适应时空门控）及 4 种消融模式实现。
 - `ms_dit_gen/metrics.py`：PSNR、SSIM、边缘一致性、色彩误差及独立 CNN 特征评估器（FFD & CAS）。
