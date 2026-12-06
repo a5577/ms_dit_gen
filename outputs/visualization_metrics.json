@@ -1,0 +1,24 @@
+{
+  "gate_dynamics": {
+    "gate_t_start_edge": 0.6753,
+    "gate_t_mid_edge": 0.6901,
+    "gate_t_end_edge": 0.7497,
+    "gate_t_start_color": 0.3247,
+    "gate_t_mid_color": 0.3099,
+    "gate_t_end_color": 0.2503
+  },
+  "tsne_cluster_metrics": {
+    "sem_only": {
+      "silhouette": 0.088,
+      "davies_bouldin": 2.6043
+    },
+    "concat": {
+      "silhouette": 0.0253,
+      "davies_bouldin": 3.7078
+    },
+    "ms_dit": {
+      "silhouette": 0.0279,
+      "davies_bouldin": 3.5824
+    }
+  }
+}

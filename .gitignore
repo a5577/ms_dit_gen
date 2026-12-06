@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.DS_Store
+
+# Large datasets, checkpoints and generated arrays are not stored in Git.
+data/*
+!data/README.md
+*.npz
+*.parquet
+*.pt
+*.pth
+*.ckpt
+
+# Local report previews and temporary files.
+~$*.docx
+*.tmp
+*.log

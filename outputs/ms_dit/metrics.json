@@ -1,0 +1,11 @@
+{
+  "psnr_db": 22.1617,
+  "ssim": 0.6996,
+  "edge_consistency": 0.9227,
+  "color_mae": 0.0105,
+  "ffd": 0.9349,
+  "cas_acc": 64.2,
+  "num_params": 11580604,
+  "train_time_sec": 405.14,
+  "final_train_loss": 0.0819
+}

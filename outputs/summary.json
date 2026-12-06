@@ -1,0 +1,79 @@
+{
+  "config": {
+    "data_dir": "/home/temp/xiangsi/ms_dit_gen/data",
+    "output_dir": "/home/temp/xiangsi/ms_dit_gen/outputs",
+    "epochs": 60,
+    "batch_size": 128,
+    "lr": 0.0003,
+    "sample_steps": 40,
+    "eval_samples": 1000,
+    "seed": 42,
+    "modes": [
+      "sem_only",
+      "sem_edge",
+      "concat",
+      "ms_dit"
+    ]
+  },
+  "classes": [
+    "airplane",
+    "bird",
+    "car",
+    "cat",
+    "deer",
+    "dog",
+    "horse",
+    "monkey",
+    "ship",
+    "truck"
+  ],
+  "train_size": 10000,
+  "test_size": 3000,
+  "eval_subset_size": 1000,
+  "results": {
+    "sem_only": {
+      "psnr_db": 9.807,
+      "ssim": 0.165,
+      "edge_consistency": 0.0526,
+      "color_mae": 0.2243,
+      "ffd": 2.4414,
+      "cas_acc": 74.8,
+      "num_params": 7359024,
+      "train_time_sec": 267.51,
+      "final_train_loss": 0.1726
+    },
+    "sem_edge": {
+      "psnr_db": 11.9663,
+      "ssim": 0.335,
+      "edge_consistency": 0.8345,
+      "color_mae": 0.1758,
+      "ffd": 4.3725,
+      "cas_acc": 52.8,
+      "num_params": 9470384,
+      "train_time_sec": 352.87,
+      "final_train_loss": 0.1179
+    },
+    "concat": {
+      "psnr_db": 21.8451,
+      "ssim": 0.6875,
+      "edge_consistency": 0.9211,
+      "color_mae": 0.016,
+      "ffd": 1.2392,
+      "cas_acc": 63.2,
+      "num_params": 7379504,
+      "train_time_sec": 295.8,
+      "final_train_loss": 0.0805
+    },
+    "ms_dit": {
+      "psnr_db": 22.1617,
+      "ssim": 0.6996,
+      "edge_consistency": 0.9227,
+      "color_mae": 0.0105,
+      "ffd": 0.9349,
+      "cas_acc": 64.2,
+      "num_params": 11580604,
+      "train_time_sec": 405.14,
+      "final_train_loss": 0.0819
+    }
+  }
+}
