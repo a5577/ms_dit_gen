@@ -2,6 +2,8 @@
 
 **Multi-Source Conditioned Diffusion Transformer with Adaptive Cross-Modal Gating**
 
+Public repository: [https://github.com/a5577/ms_dit_gen](https://github.com/a5577/ms_dit_gen)
+
 MS-DiT is a compact Diffusion Transformer for multi-source controllable image
 generation on STL-10 at 64×64 resolution. The model combines:
 

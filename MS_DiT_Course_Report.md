@@ -252,3 +252,5 @@ flowchart LR
 - `ms_dit_gen/metrics.py`：PSNR、SSIM、边缘一致性、色彩误差及独立 CNN 特征评估器（FFD & CAS）。
 - `ms_dit_gen/train_and_eval.py`：Rectified Flow 训练流程、EMA 权重维护、40 步 Midpoint ODE 采样与全套消融评估脚本。
 - `ms_dit_gen/visualize.py`：自动生成上述全部 7 张高分辨率实验与特征可视化图表。
+
+**GitHub 项目地址：** [https://github.com/a5577/ms_dit_gen](https://github.com/a5577/ms_dit_gen)
