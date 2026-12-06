@@ -23,12 +23,11 @@ ms_dit_gen/
 ├── train_and_eval.py        # training, EMA, ODE sampling and evaluation
 ├── visualize.py             # qualitative and feature-space visualizations
 ├── export_word.py           # course report export utilities
-├── REPORT.md                # complete experiment report
 ├── outputs/
 │   ├── figures/             # experiment figures
 │   ├── summary.json         # aggregate ablation metrics
 │   └── */metrics.json       # per-model metrics and training histories
-└── MS_DiT_Course_Report_Transformer-DiT架构版.docx
+└── requirements.txt
 ```
 
 ## Results
@@ -101,4 +100,4 @@ workflow. This repository therefore excludes:
 - `outputs/**/*.npz`;
 - Python caches and local temporary files.
 
-The code, report, figures, JSON metrics and training histories are included.
+The code, figures, JSON metrics and training histories are included.
